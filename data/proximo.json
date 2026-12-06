@@ -1,4 +1,13 @@
 {
-  "updatedAt": "2026-11-14T01:21:39-06:00",
-  "items": []
+  "updatedAt": "2026-12-05T19:29:31-06:00",
+  "items": [
+    {
+      "name": "Curso navideño de robótica Bless",
+      "start": "2026-12-11",
+      "end": "2027-01-15",
+      "type": "evento",
+      "area": "Bless",
+      "url": "https://app.notion.com/p/Curso-navide-o-de-rob-tica-Bless-42e397baa7a9810283b8e98c3fddc631"
+    }
+  ]
 }
