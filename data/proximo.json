@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:29:31-06:00",
+  "updatedAt": "2026-12-08T15:46:17-06:00",
   "items": [
     {
       "name": "Curso navideño de robótica Bless",
@@ -8,6 +8,13 @@
       "type": "evento",
       "area": "Bless",
       "url": "https://app.notion.com/p/Curso-navide-o-de-rob-tica-Bless-42e397baa7a9810283b8e98c3fddc631"
+    },
+    {
+      "name": "Cena Navideña Taber – 18 dic",
+      "start": "2026-12-18",
+      "type": "evento",
+      "area": "Taber",
+      "url": "https://app.notion.com/p/Cena-Navide-a-Taber-18-dic-430397baa7a9819ba503d825fa401c50"
     }
   ]
 }
