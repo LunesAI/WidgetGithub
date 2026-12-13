@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T15:46:17-06:00",
+  "updatedAt": "2026-12-12T23:03:58-06:00",
   "items": [
+    {
+      "name": "Sitio web Bless",
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "type": "evento",
+      "area": "Bless",
+      "url": "https://app.notion.com/p/Sitio-web-Bless-3ff397baa7a981d4bf6bcbf73b2ea570"
+    },
     {
       "name": "Curso navideño de robótica Bless",
       "start": "2026-12-11",
@@ -15,6 +23,13 @@
       "type": "evento",
       "area": "Taber",
       "url": "https://app.notion.com/p/Cena-Navide-a-Taber-18-dic-430397baa7a9819ba503d825fa401c50"
+    },
+    {
+      "name": "Cierre navideño SII-HN – 19 dic",
+      "start": "2026-12-19",
+      "type": "evento",
+      "area": "SII",
+      "url": "https://app.notion.com/p/Cierre-navide-o-SII-HN-19-dic-434397baa7a981199112cbaada432dea"
     }
   ]
 }
